@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/call-center-agent-burnout",
+    "description": "Call Center Agent Burnout: The Real Cost and How to Fix It Before Your Best Reps Quit",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "call",
+        "center",
+        "agent",
+        "burnout"
+    ],
+    "homepage": "https://vicistack.com/blog/call-center-agent-burnout/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\CallCenterAgentBurnout\\": "src/"
+        }
+    }
+}
